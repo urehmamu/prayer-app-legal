@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-21",
+  "defaultOffset": 0,
+  "note": "Matches Umm al-Qura / FCNA. Set defaultOffset to -1 or +1 to push a monthly moon-sighting correction."
+}
