@@ -10,17 +10,25 @@
 <header class="site">
   <div class="brand">Prayer App — Salah: Prayer Times &amp; Qibla</div>
   <h1>Privacy Policy</h1>
-  <p class="updated">Effective date: August 29, 2026</p>
+  <p class="updated">Effective date: December 24, 2026</p>
   <nav class="toc"><a href="index.html">Home</a> <a href="terms.html">Terms of Service</a> <a href="delete-data.html">Delete your data</a></nav>
 </header>
 <main>
 
 <div class="card">
   <p><strong>The short version:</strong> Prayer App does not require an account and
-  we do not operate a user-account or analytics database. Prayer times, the Tasbih
-  counter, and the Fajr adhan notification are free to use with no sign-up. Your
-  location, prayer logs, Tasbih counts, and settings stay on your device. If you
-  subscribe to Premium, Google Play or the Apple App Store processes the purchase,
+  we do not operate a user-account or analytics database. The only server we run is
+  a small relay used by the optional Quran recitation feature; it receives no
+  personal information about you (see Section 4). Every prayer and worship feature
+  is free to use with no sign-up: prayer times, adhan for all five prayers, the
+  Qibla compass and map, the Hijri calendar, Tasbih, Progress, and the Quran reader
+  and recitation. Premium is optional and only unlocks cosmetic extras, such as
+  custom Qibla compass dials and app skins. Prayer times and the Qibla direction are
+  calculated on your device, and your prayer logs, Tasbih counts, Quran bookmarks,
+  and settings stay on your device. Your location is not sent to us. It reaches
+  Google only if you choose the Live Map or Satellite view, or when your
+  phone&rsquo;s built-in place-name lookup is used (Section 2). If you subscribe to
+  Premium, Google Play or the Apple App Store processes the purchase,
   and RevenueCat receives subscription information and an anonymous app user ID so
   the app can unlock and restore Premium. Your name and email are optional and are
   sent to RevenueCat only if you enter them yourself in Settings. Sentry receives
@@ -39,17 +47,18 @@
 </div>
 
 <h2>1. Who we are</h2>
-<p>Prayer App (published on Google Play as <em>prayer-app</em> and on the Apple App
-Store as <em>Salah: Prayer Times &amp; Qibla</em>) is developed and operated by
-TechnologiesRehman, based in Ontario, Canada (&ldquo;we&rdquo; or &ldquo;us&rdquo;).
+<p>Prayer App (published on Google Play and on the Apple App Store as
+<em>Salah: Prayer Times &amp; Qibla</em>) is developed and operated by
+RehmanTechnologies, based in Ontario, Canada (&ldquo;we&rdquo; or &ldquo;us&rdquo;).
 For any privacy question or request, contact
 <a href="mailto:technologiesrehman@gmail.com">technologiesrehman@gmail.com</a>.</p>
 
 <h2>2. Data we collect and where it goes</h2>
-<p>Prayer times using the app&rsquo;s default calculation method, the Tasbih
-counter, and the Fajr adhan notification are free and available with no account, no
-sign-up, and no personal data entry. The RevenueCat rows below apply only if you
-subscribe to Premium or voluntarily add optional contact details.</p>
+<p>Prayer times with every calculation method, adhan for all five prayers, the
+Qibla compass and map, the Hijri calendar, Tasbih, Progress, the Quran reader and
+recitation, and all settings are free and available with no account, no sign-up,
+and no personal data entry. The RevenueCat rows below apply only if you subscribe
+to the optional Premium cosmetics or voluntarily add optional contact details.</p>
 <table>
   <tr><th>Data</th><th>Purpose</th><th>Where it is stored or processed</th></tr>
   <tr>
@@ -62,19 +71,64 @@ subscribe to Premium or voluntarily add optional contact details.</p>
   <tr>
     <td>Subscription status, purchase history, store transaction information, and
     anonymous app user ID</td>
-    <td>Unlocking Premium, restoring purchases, subscription support, accounting,
-    and fraud prevention.</td>
+    <td>Unlocking the optional Premium cosmetics (such as custom compass dials and
+    app skins), restoring purchases, subscription support, accounting, and fraud
+    prevention.</td>
     <td>Google Play or Apple processes the purchase. RevenueCat receives the
     subscription and entitlement information described in Section 4.</td>
   </tr>
   <tr>
     <td>Location, whether obtained from GPS or a manually chosen city</td>
     <td>Calculating prayer times and the Qibla direction.</td>
-    <td><strong>Your device only.</strong> It is not transmitted to us, RevenueCat,
-    Sentry, or another third party.</td>
+    <td><strong>Calculated on your device.</strong> Your location is not
+    transmitted to us, RevenueCat, Sentry, our recitation relay, or Quran
+    Foundation. It is sent to Google only in the two cases in the next two rows.</td>
   </tr>
   <tr>
-    <td>Settings, prayer logs, streaks, Tasbih counts, and saved city</td>
+    <td>Map area around your location (optional &mdash; only when you choose the
+    <em>Live Map</em> or <em>Satellite</em> view on the Qibla screen)</td>
+    <td>Drawing a street or satellite map under the Qibla line.</td>
+    <td>The map is provided by the Google Maps SDK for Android. To draw it, your
+    device requests map images for the small area around your location directly
+    from Google, so Google can tell the approximate area you are in. The Maps SDK
+    also sends Google your IP address, device and SDK information, a pseudonymous
+    Maps SDK identifier, crash information from the SDK, and map interaction
+    events. The default <em>Compass Rose</em> view makes no map request at all.</td>
+  </tr>
+  <tr>
+    <td>Place-name lookup (when you search for a city, or when the app finds the
+    name of the city for your GPS position)</td>
+    <td>Turning a typed city name into coordinates, and showing your city&rsquo;s
+    name.</td>
+    <td>Performed by your phone&rsquo;s built-in geocoding service. On Android
+    this is normally provided by Google, so the city name you type, or your GPS
+    coordinates, are sent to Google for the lookup. The app itself does not send
+    them to us or any other party, and the result is saved on your device
+    only.</td>
+  </tr>
+  <tr>
+    <td>Quran recitation requests (optional &mdash; only when you open the reciter
+    list or press play)</td>
+    <td>Fetching the list of reciters, the audio address for the surah you chose,
+    and the timings that highlight each ayah while it plays.</td>
+    <td>The app sends only a reciter number and a surah number to our Cloudflare
+    relay, and then streams the audio directly from the Quran Foundation audio
+    service. No name, email, location, account, or device identifier is sent. As
+    with any internet request, these services see your device&rsquo;s IP address.
+    Reading the Quran, bookmarks, and your reading position stay on your device
+    and never use the network.</td>
+  </tr>
+  <tr>
+    <td>Hijri date correction check (automatic, about every three and a half
+    days)</td>
+    <td>Keeping the Hijri calendar in line with announced moon sightings.</td>
+    <td>The app downloads a small public file from our website on GitHub Pages.
+    The request sends no information about you; like any download, GitHub sees
+    your IP address.</td>
+  </tr>
+  <tr>
+    <td>Settings, prayer logs, streaks, Tasbih counts, Quran bookmarks and reading
+    position, and saved city</td>
     <td>Providing app functionality and remembering your preferences.</td>
     <td>Your device only.</td>
   </tr>
@@ -115,6 +169,34 @@ such as the stack trace, device model, operating system version, and app version
 Our Sentry integration is configured not to send your name, email, location, or
 advertising identifier, and we remove user-identifying fields before events are
 sent. See the <a href="https://sentry.io/privacy/">Sentry Privacy Policy</a>.</p>
+<p><strong>Google</strong> provides the optional Live Map and Satellite views
+through the Google Maps SDK for Android, and on most Android phones also provides
+the built-in place-name lookup described in Section 2. Google receives the map area
+or lookup request directly from your device, together with your IP address and the
+technical information the Maps SDK collects, and uses it under the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We do not
+receive this information.</p>
+<p><strong>Cloudflare, Inc.</strong> hosts the small relay we run for the optional
+Quran recitation feature. When you use recitation, your device asks the relay for a
+reciter list or for the audio details of one surah. The request contains only a
+reciter number and a surah number, plus the IP address and basic technical headers
+that every internet request carries. The relay does not receive your name, email,
+location, or any account or device identifier, and we do not log these requests.
+Responses are cached by surah and reciter, not by user. Cloudflare processes request
+metadata to operate and secure its network under the
+<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
+<p><strong>Quran Foundation</strong> provides the recitation audio and ayah timings
+through its official Content API. Our relay, not your device, contacts the Quran
+Foundation API. Your device then streams the chosen audio file directly from the
+Quran Foundation audio service (download.quranicaudio.com), which sees your IP
+address and which file is requested, as with any download. Audio is played only
+while the app is open and is not saved by the app. See the
+<a href="https://quran.com/privacy">Quran Foundation privacy policy</a>.</p>
+<p><strong>GitHub, Inc.</strong> hosts this website, including the small public
+Hijri date correction file the app checks. That request carries no information
+about you beyond the IP address and technical headers of any download. See the
+<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub
+Privacy Statement</a>.</p>
 
 <h2>5. Notifications</h2>
 <p>Prayer reminders and adhan notifications are scheduled locally on your device.
@@ -127,8 +209,8 @@ retained by us because it never leaves your device.</p>
 <table>
   <tr><th>Data</th><th>Who holds it</th><th>How long it is retained</th></tr>
   <tr>
-    <td>Location, settings, prayer logs, streaks, Tasbih counts, saved city,
-    compass, and motion readings</td>
+    <td>Location, settings, prayer logs, streaks, Tasbih counts, Quran bookmarks
+    and reading position, saved city, compass, and motion readings</td>
     <td>Your device only &mdash; we do not receive it.</td>
     <td><strong>We retain none of it.</strong> It remains on your device until you
     delete it in the app, clear the app&rsquo;s storage, or uninstall the app.</td>
@@ -137,8 +219,9 @@ retained by us because it never leaves your device.</p>
     <td>Optional name and email</td>
     <td>Your device and RevenueCat as customer attributes.</td>
     <td>The on-device copy remains until you delete it. RevenueCat retains the
-    attributes while they are associated with its customer record or until a
-    deletion request is processed. Deleting in the app immediately removes the local
+    attributes until you delete them or a deletion request is processed, and in
+    any case for no more than <strong>24 months</strong> after your last use of the
+    app. Deleting in the app immediately removes the local
     copy and requests that RevenueCat clear those attributes. If remote clearing
     cannot be confirmed, the app tells you to retry or contact us. Verified email
     deletion requests are completed <strong>within 30 days</strong>. We keep no
@@ -147,8 +230,9 @@ retained by us because it never leaves your device.</p>
   <tr>
     <td>Subscription status and anonymous app user ID</td>
     <td>RevenueCat.</td>
-    <td>Retained while needed to provide, verify, support, and restore subscription
-    entitlements, prevent fraud, or comply with legal obligations. If we can
+    <td>Retained for the life of the subscription and up to
+    <strong>24 months</strong> after it ends, so you can restore a purchase, and
+    as needed to prevent fraud or comply with legal obligations. If we can
     identify the RevenueCat customer record from a verified deletion request, we
     will use RevenueCat&rsquo;s customer-deletion controls within 30 days, except
     for information that must be retained by law. Restoring a mobile-store purchase
@@ -171,6 +255,23 @@ retained by us because it never leaves your device.</p>
     applicable Sentry retention setting. These reports are configured not to include
     your name, email, location, or advertising identifier.</td>
   </tr>
+  <tr>
+    <td>Map and place-name lookup requests (optional map views and city lookup)</td>
+    <td>Google.</td>
+    <td><strong>We retain none of it</strong>; these requests go from your device
+    to Google and never reach us. Google retains them under the Google Privacy
+    Policy.</td>
+  </tr>
+  <tr>
+    <td>Quran recitation requests (reciter and surah numbers, IP address)</td>
+    <td>Our Cloudflare relay; the Quran Foundation audio service.</td>
+    <td><strong>We retain none of it.</strong> The relay keeps no request log and
+    caches responses only by surah and reciter, for up to 24 hours, with no user
+    information. Cloudflare and Quran Foundation may keep standard network and
+    security logs under their own policies. On your device, the reciter list and
+    audio details for recently played surahs are cached for up to 7 days; the audio
+    itself is not saved.</td>
+  </tr>
 </table>
 <p>We do not maintain a server-side account database, advertising profile, or
 behavioral analytics profile for Prayer App users.</p>
@@ -189,7 +290,10 @@ you may use either of the following deletion methods.</p>
 </ol>
 <p>This immediately and permanently deletes the app data stored on your device,
 including settings, prayer logs, streaks, Tasbih counts, saved location, and the
-local profile. It also requests that RevenueCat clear any optional name and email
+local profile. It also clears saved Quran bookmarks, reading position, and the
+recitation cache. Qibla compass display choices and the downloaded Hijri date
+correction contain no personal information and stay until you clear the
+app&rsquo;s storage or uninstall the app. It also requests that RevenueCat clear any optional name and email
 you entered. If the RevenueCat request cannot be confirmed, the app reports a
 partial deletion and tells you to retry or contact us. Uninstalling the app also
 removes on-device app data, but does not by itself cancel a subscription or submit
@@ -216,12 +320,16 @@ required to be retained, the associated RevenueCat customer record.</p>
   separately in Google Play Subscriptions or the Apple App Store subscription
   settings to stop future billing.</li>
   <li><strong>Store and legally required transaction records may be retained.</strong>
-  Google Play, Apple, RevenueCat, or TechnologiesRehman may retain limited
+  Google Play, Apple, RevenueCat, or RehmanTechnologies may retain limited
   transaction information for the period described in Section 6 when required for
   accounting, fraud prevention, dispute resolution, or legal compliance.</li>
   <li><strong>Crash reports cannot normally be matched to you.</strong> They are
   configured without your name, email, location, or advertising identifier and
   expire under the Sentry retention period described in Section 6.</li>
+  <li><strong>Requests made directly to Google, Cloudflare, or Quran
+  Foundation</strong> (map views, place-name lookups, and recitation downloads)
+  never reach us, so we cannot delete their records. Those companies handle them
+  under their own privacy policies.</li>
 </ul>
 
 <h2>8. Your rights</h2>
@@ -242,8 +350,9 @@ will take appropriate steps to delete it.</p>
 
 <h2>10. Security</h2>
 <p>The local profile is stored using the platform&rsquo;s secure storage facilities,
-including Android Keystore or iOS Keychain where supported. Data sent to RevenueCat
-or Sentry is encrypted in transit using HTTPS/TLS. No method of electronic storage
+including Android Keystore or iOS Keychain where supported. Data sent to RevenueCat,
+Sentry, Google Maps, our recitation relay, or the Quran Foundation audio service is
+encrypted in transit using HTTPS/TLS. No method of electronic storage
 or transmission is completely secure, but we limit the data sent to service providers
 and use reasonable safeguards appropriate to the data involved.</p>
 
